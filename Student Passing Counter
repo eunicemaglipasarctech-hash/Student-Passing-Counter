@@ -1,0 +1,33 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    int grade;
+    int passed = 0;
+    int failed = 0;
+
+    cout << "===== STUDENT PASSING COUNTER =====\n";
+
+    cout << "Enter grade (-1 to stop): ";
+    cin >> grade;
+
+    while (grade != -1) {
+
+        if (grade >= 75) {
+            passed++;
+        }
+        else {
+            failed++;
+        }
+
+        cout << "Enter grade (-1 to stop): ";
+        cin >> grade;
+    }
+
+    cout << "\n===== RESULTS =====\n";
+    cout << "Students Passed: " << passed << endl;
+    cout << "Students Failed: " << failed << endl;
+
+    return 0;
+}
